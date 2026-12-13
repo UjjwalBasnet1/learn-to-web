@@ -1,4 +1,4 @@
-# learn-to-web
+# READ this FIRST
 
 The `s1/` directory contains HTML code files for CSIT first semester Section S1 students. S1 students can find the code done in class in `s1/`.
 

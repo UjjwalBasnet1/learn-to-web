@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <form action="/index.html" method="GET">
+        <label for="full_name">Full name:</label>
+        <input type="text" name="fullname"
+        placeholder="Full name" required />
+        <br>
+        <br>
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Email address" required/>
+        <br><br>
+        
+        <input type="number" placeholder="Enter your age">
+        <br>
+
+        <select>
+            <option selected disabled>Select your gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Others</option>
+        </select>
+        <br><br>
+        <label>Select your age group</label>
+        <br>
+        <input type="radio" name="age_group" value="Minor" />
+        <label>Below 18</label>
+
+        <input type="radio" name="age_group" value="Young" />
+        <label>18 to 64</label>
+        <input type="radio" name="age_group" value="Aged" />
+        <label>Above 64</label>
+        <br><br>
+
+        <input type="password" name="password" placeholder="Enter your password" required/>
+        <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
